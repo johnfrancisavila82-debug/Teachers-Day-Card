@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy World Teacher's Day!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <button id="playButton">Play Audio</button>
+  <div class="body">
+    <div class="birthdayCard">
+      <div class="cardFront"><h3 class="happy">Happy World Teacher's Day!</h3>
+        <div class="image">
+          <img src="c:\Users\My User\Downloads\Randy.jpg" alt="image">
+        </div>
+      </div>
+      <div class="cardInside">
+        <h3 class="back">HAPPY TEACHER'S DAY SIR RANDY D. BELLO</h3>
+        <p contenteditable="true">Dear sir Randy,</p>
+        <p contenteditable="true">Salamat po sa pag tukdo sa amon, sa pasensiya na gina hatag mo, sa pag intindi sa amon, bisan mga pasaway kami naga pasalamat gihapon kami na ikaw an naging adviser namon.</p>
+        <p contenteditable="true" class="name">John Francis</p>
+      </div>
+    </div>
+  </div>
+  <audio id="audio" src="c:\Users\My User\Downloads\HONOR SOCIETY - WHERE ARE YOU NOW - BANDSLAM MUSIC VIDEO [8UqlZdqONvY].mp3"></audio>
+  <script src="main.js"></script>
+</body>
+</html>
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+  const audio = document.getElementById("audio");
+  const playButton = document.getElementById("playButton");
+ 
+  playButton.addEventListener("click", function() {
+    if (audio.paused) {
+      audio.play();
+      playButton.textContent = "Pause Music";
+    } else {
+      audio.pause();
+      playButton.textContent = "Play Music";
+    }
+  });
+});
+
+</script>
